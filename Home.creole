@@ -62,7 +62,7 @@
   * Squid 缓存状态
   * 每小时 提交一次
 
-^ JOIN ^Key                                    ^ Value          ^ K/V or Content ^^
+| JOIN |Key                                    | Value          | K/V or Content ||
 | Key  | [[TDM:squid:cache|squid]]             | ResourcesTotal | 资源数         ||
 | :::  | :::                                   | ResourcesHIT   | 资源命中数     ||
 | :::  | :::                                   | ResourcesMISS  | 资源未命中数   ||
@@ -74,7 +74,7 @@
   * Raid 硬盘信息
   * 每天 提交一次
 
-^ JOIN ^Key                                  ^ Value      ^ K/V or Content ^^
+| JOIN |Key                                   | Value     | K/V or Content ||
 | Key  | [[TDM:client:api:Raid|raid]]         | status    | Raid状态       ||
 | :::  | :::                                  | level     | Raid等级       ||
 | :::  | :::                                  | conn      | Raid硬盘数     ||
