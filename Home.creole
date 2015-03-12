@@ -5,7 +5,7 @@
   * 服务器基本信息
   * 每 五分钟 提交一次 
 
-^ JOIN ^Key                                    ^ Value     ^ K/V or Content ^^
+| JOIN |Key                                    | Value     | K/V or Content ||
 | Key  | [[TDM:client:api:HostName|host]]      | hostname  | 计算机名       ||
 | :::  | :::                                   | Hz        | CPU主频        ||
 | :::  | :::                                   | type      | CPU型号        ||
